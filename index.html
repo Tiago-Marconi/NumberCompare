@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Compare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Number <span>Compare</span></h1>
+    </header>
+
+    <main>
+
+        <!-- COMPARADOR DE 2 NÚMEROS -->
+        <section class="card">
+            <h2>Comparador de 2 números</h2>
+            <p class="description">Introduz dois números para os comparar.</p>
+
+            <form id="formDois">
+                <div class="inputs">
+                    <div>
+                        <label for="num1">Primeiro número</label>
+                        <input type="number" id="num1"
+                            placeholder="Ex: 15" step="any" required>
+                    </div>
+
+                    <div>
+                        <label for="num2">Segundo número</label>
+                        <input type="number" id="num2"
+                            placeholder="Ex: 25" step="any" required>
+                    </div>
+                </div>
+
+                <div class="buttons">
+                    <button type="submit">Comparar números</button>
+                    <button type="reset" class="reset">Limpar</button>
+                </div>
+            </form>
+
+            <div id="resultadoDois" class="resultado" aria-live="polite">
+                <p>Os resultados aparecerão aqui.</p>
+            </div>
+        </section>
+
+
+        <!-- COMPARADOR DE 3 NÚMEROS -->
+        <section class="card">
+            <h2>Comparador de 3 números</h2>
+            <p class="description">Introduz três números para os comparar.</p>
+
+            <form id="formTres">
+                <div class="inputs">
+                    <div>
+                        <label for="num3">Primeiro número</label>
+                        <input type="number" id="num3"
+                            placeholder="Ex: 10" step="any" required>
+                    </div>
+
+                    <div>
+                        <label for="num4">Segundo número</label>
+                        <input type="number" id="num4"
+                            placeholder="Ex: 20" step="any" required>
+                    </div>
+
+                    <div>
+                        <label for="num5">Terceiro número</label>
+                        <input type="number" id="num5"
+                            placeholder="Ex: 30" step="any" required>
+                    </div>
+                </div>
+
+                <div class="buttons">
+                    <button type="submit">Comparar números</button>
+                    <button type="reset" class="reset">Limpar</button>
+                </div>
+            </form>
+
+            <div id="resultadoTres" class="resultado" aria-live="polite">
+                <p>Os resultados aparecerão aqui.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Number Compare | Trabalho de Aplicações Informáticas</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

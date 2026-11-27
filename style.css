@@ -1,0 +1,182 @@
+/* ESTILO GERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101323;
+    color: white;
+    min-height: 100vh;
+}
+
+/* CABEÇALHO */
+
+header {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+header span {
+    color: #9b7bff;
+}
+
+header p {
+    color: #b7b9ca;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+main {
+    width: 90%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* CARTÕES */
+
+.card {
+    background: #1b2035;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    border: 1px solid #343b57;
+}
+
+.card h2 {
+    color: #b69aff;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #b7b9ca;
+    margin-bottom: 25px;
+}
+
+/* CAMPOS DOS FORMULÁRIOS */
+
+.inputs {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.inputs div {
+    flex: 1;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #d7d8e5;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #454c6b;
+    border-radius: 8px;
+    background: #101323;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #9b7bff;
+}
+
+/* BOTÕES */
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 13px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #8060e8;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #997df5;
+}
+
+.reset {
+    background: #353c56;
+}
+
+.reset:hover {
+    background: #4b5472;
+}
+
+/* RESULTADOS */
+
+.resultado {
+    background: #101727;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 25px;
+    border-left: 4px solid #8060e8;
+    color: #d7d8e5;
+    line-height: 1.8;
+    min-height: 65px;
+}
+
+.resultado h3 {
+    color: #b69aff;
+    margin-bottom: 8px;
+}
+
+.resultado strong {
+    color: white;
+}
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #777e99;
+    font-size: 13px;
+}
+
+/* ADAPTAÇÃO A TELEMÓVEIS */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    .inputs {
+        flex-direction: column;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
